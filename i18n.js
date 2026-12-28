@@ -3,7 +3,7 @@ const zh = {
   "MIPES | Multi-unit Integrated Performance & Engagement System": "MIPES｜多单位综合对抗与效能评估系统",
   "MIPES connects thousands of participants across multiple units in one exercise. Follow simulated engagements live and review team performance in 3D.": "MIPES 支持多个单位的数千名参训人员在同一场演训中协同训练。教官可实时跟踪模拟交战，并通过 3D 回放评估团队表现。",
   "Explore the MIPES collective training system, ARTS robotic targets and training accessories for multi-unit exercises.": "了解 MIPES 协同训练系统、ARTS 机器人靶标以及多单位演训所需的训练配套产品。",
-  "Explore MIPES in a multi-unit exercise. Select a soldier, vehicle or instructor’s tablet to see how equipment connects teams in the field.": "在多单位演训场景中探索 MIPES。选择单兵、车辆或教官的平板电脑，了解各类装备如何连接参训队伍。",
+  "Explore a MIPES field exercise. Zoom in on soldiers, vehicles, the instructor’s tablet and simulated ordnance to see how teams train together.": "探索 MIPES 现场演训。放大查看单兵、车辆、教官平板电脑和模拟弹药，了解各队如何协同训练。",
   "Collective training": "协同训练",
   "Multi-unit exercises": "多单位演训",
   "Train together.": "协同训练，",
