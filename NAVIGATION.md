@@ -5,7 +5,7 @@ Give visitors two ways to find the same equipment. **Explore the battlespace** s
 | Main navigation | 简体中文 | Visitor question | Content and next step |
 | --- | --- | --- | --- |
 | [Overview](dist/index.html#overview) | 概览 | What is MIPES? | [Multi-unit Integrated Performance & Engagement System](dist/index.html#name) explains the five letters and how the units train together. The main action opens the field exercise. |
-| [Explore the battlespace](dist/catalogue.html#field) | 探索演训场景 | Where does each item fit? | Select a soldier, vehicle or instructor’s tablet. Explore equipment in context, then see how instructors review an event. |
+| [Explore the battlespace](dist/catalogue.html#field) | 探索演训场景 | Where does each item fit? | Select a soldier, vehicle, instructor’s tablet or simulated ordnance. Explore equipment in context, then see how instructors review an event. |
 | [Systems & equipment](dist/catalogue.html#all) | 系统与装备 | Which products suit my training programme? | Browse the MIPES collective training system, ARTS robotic targets and training accessories. Open a related item, comparison or the product specifications. |
 | [Technology](dist/catalogue.html#technology) | 技术 | What can instructors see? | Follow a simulated event from wearable sensors to exercise control and 3D after-action review. |
 | [Resources](dist/catalogue.html#resources) | 资料中心 | What can I take away? | Access the summary questionnaire, product specifications, X03 and X04 comparison and briefing request. |
@@ -14,8 +14,9 @@ Give visitors two ways to find the same equipment. **Explore the battlespace** s
 ### Explore the battlespace
 
 - **Field exercise** opens with a wide view. The left foreground soldier and the centre soldier each have a close-up. Select [helmet sensors](dist/catalogue.html#helmet), [sensor vest](dist/catalogue.html#vest) or [weapon module](dist/catalogue.html#module) for a reference image and a short description. The markers illustrate typical placement. The exact module position depends on the configuration.
-- **Vehicle systems** connects the [vehicle overview](dist/catalogue.html#vehicles) to simulated effects and exercise control.
-- **Instructor’s tablet** opens [exercise control](dist/catalogue.html#control), with routes to communications, soldier equipment and [3D after-action review](dist/catalogue.html#replay).
+- **Vehicle systems** opens a close-up of the tank on the left or the [armoured vehicle on the right](dist/catalogue.html#vehicles). The markers show illustrative positions for the antennas, training terminal and laser receiver. Actual mounting varies by vehicle.
+- **Instructor’s tablet** opens [exercise control](dist/catalogue.html#control). Select the 3D view, team data, vehicle status or exercise map, then continue to [3D after-action review](dist/catalogue.html#replay).
+- **[Simulated ordnance](dist/catalogue.html#ordnance)** shows a training grenade and mine simulator from the brochure alongside a virtual area effect. These are illustrations added to the field scene.
 - **ARTS range** opens the [robotic target overview](dist/catalogue.html#arts), with links to mobility, posture and response, and training suit integration.
 - **Preparation & practice** groups [training accessories](dist/catalogue.html#prepare) by calibration, dry-fire practice, lighting and targets. Visitors can [compare X03 and X04](dist/catalogue.html#compare).
 

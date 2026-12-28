@@ -8,7 +8,7 @@ Serve `dist/` with a local HTTP server to review motion and interactions. For ex
 
 ## Current interaction
 
-Select the foreground soldier on the left or the soldier in the centre. Choose a marker or equipment row, then use **Back to exercise** to return. Escape closes a detail first and then returns to the wide view. Pause stops the camera and atmospheric motion. System preferences for reduced motion are respected.
+Select either highlighted soldier, the tank on the left, the armoured vehicle on the right, the instructor’s tablet or the simulated ordnance on the ground. Choose a marker or a row to inspect it. **Back to exercise** returns to the wide view. Escape closes a detail first and then returns to the wide view. Pause stops the camera and atmospheric motion. System preferences for reduced motion are respected.
 
 See [the navigation guide](NAVIGATION.md) for the sections and entry points. The briefing form copies a request locally. The brochure questionnaire unlocks a local summary PDF for testing. Neither form sends an email.
 
