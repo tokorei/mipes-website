@@ -1,13 +1,17 @@
 # MIPES website
 
-Responsive single-page MIPES product website. The site uses a dark olive visual system, supplied brochure imagery, and concise public-facing copy. Detailed system architecture and specifications are intentionally omitted.
+[MIPES](https://tokorei.github.io/mipes-website/) stands for **Multi-unit Integrated Performance & Engagement System** (多单位综合对抗与效能评估系统). The bilingual website introduces collective training, shows equipment in a [field exercise](https://tokorei.github.io/mipes-website/catalogue.html#field) and provides product specifications.
 
-Serve `dist/` with a local HTTP server to review motion and interactions. This repository is source storage only; uploading to GitHub does not publish the website.
+The `main` branch contains the source in `dist/`. GitHub Pages serves a copy of that directory from the root of `gh-pages`.
+
+Serve `dist/` with a local HTTP server to review motion and interactions. For example, run `python3 -m http.server 8863 --bind 127.0.0.1 --directory dist` from this directory, then open [the field exercise](http://127.0.0.1:8863/catalogue.html#field). The HTML pages can also be opened directly. Using a single local origin lets the browser remember language selection across pages.
 
 ## Current interaction
 
-The briefing links lead to a local form that prepares a request for copying. It does not send data or use the placeholder contact address as a destination.
+Select the foreground soldier on the left or the soldier in the centre. Choose a marker or equipment row, then use **Back to exercise** to return. Escape closes a detail first and then returns to the wide view. Pause stops the camera and atmospheric motion. System preferences for reduced motion are respected.
+
+See [the navigation guide](NAVIGATION.md) for the sections and entry points. The briefing form copies a request locally. The brochure questionnaire unlocks a local summary PDF for testing. Neither form sends an email.
 
 ## Logo status
 
-The header uses the approved round M source badge beside the text “MIPES”. The composite header treatment remains pending approval as a logo lockup. The footer uses the supplied reversed logo master on black. See `LOGO_AUDIT.md`.
+The header and footer use the same round M badge and adjacent “MIPES” text. See [the logo audit](LOGO_AUDIT.md).
